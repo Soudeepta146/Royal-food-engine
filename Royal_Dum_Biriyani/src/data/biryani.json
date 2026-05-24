@@ -1,0 +1,304 @@
+{
+  "brand": {
+    "name": {
+      "en": "Royal",
+      "hi": "रॉयल",
+      "bn": "রয়্যাল"
+    },
+    "subName": {
+      "en": "Dum Biryani",
+      "hi": "दम बिरयानी",
+      "bn": "দম বিরিয়ানি"
+    },
+    "logo": "👑",
+    "colors": {
+      "primary": "#B47B25",
+      "bg": "#FDF8F1"
+    },
+    "social": {
+      "whatsapp": "+91 9876543210",
+      "insta": "#",
+      "fb": "#"
+    }
+  },
+
+  "hero": {
+    "badge": {
+      "en": "THE ROYAL TASTE",
+      "hi": "शाही स्वाद",
+      "bn": "রাজকীয় স্বাদ"
+    },
+    "title": {
+      "en": "YOU DESERVE",
+      "hi": "आपके लिए",
+      "bn": "আপনার জন্য"
+    },
+    "description": {
+      "en": "A perfect blend of rich spices, long-grain basmati rice, and centuries-old royal traditions. Experience royalty in every bite.",
+      "hi": "मसालों, लंबे बासमती चावल और पुरानी परंपराओं का एक अनूठा संगम। हर कौर में राजसी स्वाद का अनुभव करें।",
+      "bn": "সমৃদ্ধ মশলা, লম্বা বাসমতি চাল এবং শতাব্দী প্রাচীন রাজকীয় ঐতিহ্যের একটি নিখুঁত সংমিশ্রণ।"
+    },
+    "image": "https://images.unsplash.com/photo-1701579231349-d7459c40919d?q=80&w=1200&auto=format&fit=crop",
+    "videoCta": {
+      "en": "Watch Our Story",
+      "hi": "हमारी कहानी देखें",
+      "bn": "আমাদের গল্প দেখুন"
+    }
+  },
+
+  "features": [
+    {
+      "id": 1,
+      "icon": "Utensils"
+    },
+    {
+      "id": 2,
+      "icon": "Leaf"
+    },
+    {
+      "id": 3,
+      "icon": "ChefHat"
+    },
+    {
+      "id": 4,
+      "icon": "Truck"
+    }
+  ],
+
+  "categories": [
+    "BIRYANI",
+    "STARTERS",
+    "CURRIES",
+    "DESSERTS",
+    "DRINKS"
+  ],
+
+  "menu": [
+    {
+      "id": 1,
+      "name": {
+        "en": "Chicken Dum Biryani",
+        "hi": "चिकन दम बिरयानी",
+        "bn": "চিকেন দম বিরিয়ানি"
+      },
+      "price": 299,
+      "category": "BIRYANI",
+      "isVeg": false,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&q=80&w=800",
+      "desc": {
+        "en": "Traditional Hyderabadi style chicken biryani with saffron.",
+        "hi": "केसर के साथ पारंपरिक हैदराबादी शैली की चिकन बिरयानी।",
+        "bn": "জাফরান দিয়ে ঐতিহ্যবাহী হায়দ্রাবাদি স্টাইলের চিকেন বিরিয়ানি।"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "en": "Mutton Dum Biryani",
+        "hi": "मटन दम बिरयानी",
+        "bn": "মটন দম বিরিয়ানি"
+      },
+      "price": 399,
+      "category": "BIRYANI",
+      "isVeg": false,
+      "rating": 5.0,
+      "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&q=80&w=800",
+      "desc": {
+        "en": "Tender mutton pieces slow-cooked with aromatic basmati.",
+        "hi": "सुगंधित बासमती के साथ धीमी आंच पर पकाया गया मटन।",
+        "bn": "সুগন্ধি বাসমতির সাথে ধীর আঁচে রান্না করা মটন।"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "en": "Paneer Biryani",
+        "hi": "पनीर बिरयानी",
+        "bn": "পনির বিরিয়ানি"
+      },
+      "price": 249,
+      "category": "BIRYANI",
+      "isVeg": true,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Fresh cottage cheese cubes marinated in special spices.",
+        "hi": "विशेष मसालों में मैरीनेट किए गए ताजे पनीर के टुकड़े।",
+        "bn": "বিশেষ মশলায় ম্যারিনেট করা টাটকা পনিরের কিউব।"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "en": "Veg Dum Biryani",
+        "hi": "वेज दम बिरयानी",
+        "bn": "ভেজ দম বিরিয়ানি"
+      },
+      "price": 199,
+      "category": "BIRYANI",
+      "isVeg": true,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Seasonal vegetables layered with premium basmati rice.",
+        "hi": "प्रीमियम बासमती चावल के साथ मौसमी सब्जियां।",
+        "bn": "প্রিমিয়াম বাসমতি চালের সাথে ঋতুভিত্তিক সবজি।"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "en": "Paneer Tikka",
+        "hi": "पनीर टिक्का",
+        "bn": "পনির টিক্কা"
+      },
+      "price": 249,
+      "category": "STARTERS",
+      "isVeg": true,
+      "rating": 4.8,
+      "image": "/food/paneerTikka.png",
+      "desc": {
+        "en": "Clay oven roasted cottage cheese with bell peppers.",
+        "hi": "शिमला मिर्च के साथ तंदूर में भुना हुआ पनीर।",
+        "bn": "বেল পেপারের সাথে তন্দুরে ভাজা পনির।"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "en": "Chicken Seekh Kebab",
+        "hi": "चिकन सीक कबाब",
+        "bn": "চিকেন শিক কাবাব"
+      },
+      "price": 289,
+      "category": "STARTERS",
+      "isVeg": false,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1529563021893-cc83c992d75d?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Minced chicken skewers infused with fresh herbs.",
+        "hi": "ताजी जड़ी-बूटियों के साथ तैयार चिकन कबाब।",
+        "bn": "টাটকা ভেষজ দিয়ে তৈরি চিকেন শিক কাবাব।"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "en": "Butter Chicken",
+        "hi": "बटर चिकन",
+        "bn": "বাটার চিকেন"
+      },
+      "price": 349,
+      "category": "CURRIES",
+      "isVeg": false,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Chicken cooked in a creamy tomato and butter gravy.",
+        "hi": "मलाईदार टमाटर और मक्खन की ग्रेवी में पका हुआ चिकन।",
+        "bn": "ক্রিমি টমেটো এবং মাখনের গ্রেভিতে রান্না করা চিকেন।"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "en": "Dal Makhani",
+        "hi": "दाल मखनी",
+        "bn": "ডাল মাখানি"
+      },
+      "price": 229,
+      "category": "CURRIES",
+      "isVeg": true,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Overnight slow-cooked black lentils with cream.",
+        "hi": "मक्खन और क्रीम के साथ धीमी आंच पर पकी काली दाल।",
+        "bn": "মাখন এবং ক্রিম দিয়ে ধীর আঁচে রান্না করা ডাল।"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "en": "Gulab Jamun",
+        "hi": "गुलाब जामुन",
+        "bn": "গুলাব জামুন"
+      },
+      "price": 129,
+      "category": "DESSERTS",
+      "isVeg": true,
+      "rating": 4.9,
+      "image": "/food/gulabJamun.png",
+      "desc": {
+        "en": "Soft milk dumplings soaked in cardamom syrup.",
+        "hi": "इलायची की चाशनी में डूबे हुए नरम गुलाब जामुन।",
+        "bn": "এলাচের সিরাপে ভেজানো নরম গুলাব জামুন।"
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "en": "Shahi Tukda",
+        "hi": "शाही टुकड़ा",
+        "bn": "শাহী টুকরা"
+      },
+      "price": 159,
+      "category": "DESSERTS",
+      "isVeg": true,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Bread pudding with thick rabri and dry fruits.",
+        "hi": "गाढ़ी रबड़ी और सूखे मेवों के साथ शाही ब्रेड पुडिंग।",
+        "bn": "ঘন রাবড়ি এবং ড্রাই ফ্রুটস দিয়ে তৈরি শাহী টুকরা।"
+      }
+    },
+    {
+      "id": 11,
+      "name": {
+        "en": "Mango Lassi",
+        "hi": "मैंगो लस्सी",
+        "bn": "আম লস্যি"
+      },
+      "price": 99,
+      "category": "DRINKS",
+      "isVeg": true,
+      "rating": 4.7,
+      "image": "/food/mangoLassi.png",
+      "desc": {
+        "en": "Chilled yogurt drink with fresh Alphonso mangoes.",
+        "hi": "ताजे आम के साथ ठंडी और मलाईदार लस्सी।",
+        "bn": "তাজা আম দিয়ে তৈরি ঠান্ডা এবং ক্রিমি লস্যি।"
+      }
+    },
+    {
+      "id": 12,
+      "name": {
+        "en": "Masala Chai",
+        "hi": "मसाला चाय",
+        "bn": "মশলা চা"
+      },
+      "price": 49,
+      "category": "DRINKS",
+      "isVeg": true,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?q=80&w=1200&auto=format&fit=crop",
+      "desc": {
+        "en": "Indian tea brewed with fresh ginger and spices.",
+        "hi": "अदरक और मसालों के साथ बनी ताजी भारतीय चाय।",
+        "bn": "আদা এবং মশলা দিয়ে তৈরি তাজা ভারতীয় চা।"
+      }
+    }
+  ],
+
+  "locations": [
+    {
+      "city": "Downtown",
+      "address": "123 Royal Lane, Foodie Street",
+      "phone": "+91 12345 67890",
+      "timing": "11:00 AM - 11:00 PM"
+    }
+  ]
+}
+

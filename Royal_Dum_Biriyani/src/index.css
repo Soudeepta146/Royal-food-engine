@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles to ensure the premium look */
+body {
+  @apply bg-royal-bg text-royal-dark font-sans antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+/* Reusable Button Classes */
+.btn-gold {
+  @apply bg-royal-gold text-white px-8 py-3 rounded-md font-bold hover:bg-royal-goldDark transition-all shadow-md;
+}
+
+.btn-outline {
+  @apply border-2 border-royal-gold text-royal-gold px-8 py-3 rounded-md font-bold hover:bg-royal-gold hover:text-white transition-all;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
