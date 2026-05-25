@@ -4,17 +4,156 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Base styles to ensure the premium look */
+:root {
+  --primary: #B47B25;
+  --secondary: #FDF8F1;
+}
+
+/* Base Body Transition */
 body {
+  @apply bg-royal-bg text-royal-dark font-sans antialiased transition-colors duration-500;
+}
+
+/* FULL PAGE DARK MODE FORCE */
+.dark body {
+  @apply bg-zinc-950 text-white;
+}
+
+/* Fix Headings Visibility in Dark Mode */
+.dark h1, .dark h2, .dark h3, .dark .font-serif {
+  @apply text-white !important;
+}
+
+/* Fix Paragraphs Visibility */
+.dark p, .dark .text-royal-dark\/70 {
+  @apply text-zinc-400 !important;
+}
+
+/* Reusable Button Classes */
+.btn-gold {
+  background-color: var(--primary);
+  @apply text-white px-8 py-3 rounded-md font-bold transition-all shadow-md active:scale-95;
+}
+
+.btn-outline {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  @apply px-8 py-3 rounded-md font-bold transition-all active:scale-95;
+}
+
+/* Dark mode for specifically light containers */
+.dark section, .dark .bg-white, .dark .bg-royal-bg {
+  @apply bg-zinc-950 border-zinc-800 !important;
+}
+
+/* Make cards pop in dark mode */
+.dark .bg-white.rounded-\[2\.5rem\], .dark .rounded-3xl {
+  @apply bg-zinc-900 border-zinc-800 shadow-2xl !important;
+}
+
+
+
+
+
+
+
+
+
+
+/* @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #B47B25;
+  --secondary: #FDF8F1;
+}
+
+/* Base styles with smooth color transitions */
+/* body {
+  @apply bg-royal-bg text-royal-dark font-sans antialiased transition-colors duration-500;
+}
+
+.dark body {
+  @apply bg-zinc-950 text-white;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+} */
+
+/* Reusable Button Classes */
+/* .btn-gold {
+  background-color: var(--primary);
+  @apply text-white px-8 py-3 rounded-md font-bold transition-all shadow-md active:scale-95;
+}
+
+.btn-outline {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  @apply px-8 py-3 rounded-md font-bold transition-all active:scale-95;
+}
+
+.btn-outline:hover {
+  background-color: var(--primary);
+  @apply text-white;
+} */
+
+/* Global Dark Mode Overrides */
+/* .dark section, .dark footer {
+  @apply bg-zinc-950 text-white border-zinc-800;
+}
+
+.dark .bg-white {
+  @apply bg-zinc-900 text-white border-zinc-800;
+}
+
+.dark p {
+  @apply text-zinc-400;
+} */
+
+/* Dark mode for Food Cards and Inputs */
+/* .dark input, .dark textarea {
+  @apply bg-zinc-800 border-zinc-700 text-white placeholder:text-zinc-500;
+}
+
+.dark .shadow-xl {
+  @apply shadow-black/40;
+} */
+
+/* Radial Mask for Hero Image */
+/* .hero-mask {
+  mask-image: radial-gradient(circle, black 65%, transparent 95%);
+  -webkit-mask-image: radial-gradient(circle, black 65%, transparent 95%);
+} */ 
+
+
+
+
+
+
+
+
+
+/* @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles to ensure the premium look */
+/* body {
   @apply bg-royal-bg text-royal-dark font-sans antialiased;
 }
 
 h1, h2, h3, h4 {
   @apply font-serif;
-}
+} */
 
 /* Reusable Button Classes */
-.btn-gold {
+/* .btn-gold {
   @apply bg-royal-gold text-white px-8 py-3 rounded-md font-bold hover:bg-royal-goldDark transition-all shadow-md;
 }
 
@@ -24,5 +163,4 @@ h1, h2, h3, h4 {
 
 .glass {
   @apply bg-white/80 backdrop-blur-md border border-white/20;
-}
-
+}  */

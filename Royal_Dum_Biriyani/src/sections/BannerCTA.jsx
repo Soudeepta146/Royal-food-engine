@@ -8,8 +8,7 @@ export const BannerCTA = () => {
 
   return (
     <section className="px-6 md:px-10 py-10 max-w-7xl mx-auto">
-      <div className="bg-[#1C160E] rounded-[40px] overflow-hidden relative flex flex-col md:flex-row items-center justify-between px-8 md:px-16 py-16 shadow-2xl">
-        
+        <div className="bg-[#1C160E] dark:bg-zinc-900/50 rounded-[40px] border border-white/5 dark:border-[#B47B25]/20 overflow-hidden relative flex flex-col md:flex-row items-center justify-between px-8 md:px-16 py-16 shadow-2xl">
         {/* Decorative Background Pattern */}
         <div className="absolute inset-0 opacity-10 pointer-events-none">
             <div className="absolute top-0 left-0 w-full h-full border-[1px] border-[#B47B25]/20 scale-150 rounded-full"></div>

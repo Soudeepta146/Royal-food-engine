@@ -25,7 +25,7 @@ function App() {
   if (!data) return null;
 
   return (
-    <div className="bg-[#FDF8F1] min-h-screen">
+    <div className="bg-[#FDF8F1] dark:bg-zinc-950 min-h-screen transition-colors duration-500 selection:bg-[#B47B25] selection:text-white">
       {/* <Toaster position="bottom-center" /> */}
       <Toaster 
         position="bottom-center" 

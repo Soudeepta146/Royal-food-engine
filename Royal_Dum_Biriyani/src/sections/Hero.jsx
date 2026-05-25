@@ -36,8 +36,7 @@ export const Hero = () => {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
-          // className="text-5xl md:text-8xl lg:text-7xl font-serif font-black mb-8 leading-[0.9] text-[#2A1A0A] uppercase"
-          className="text-5xl md:text-5xl lg:text-8xl font-serif font-black mb-8 leading-[0.9] text-[#2A1A0A] uppercase"
+          className="text-6xl md:text-9xl font-serif font-black mb-6 leading-[0.85] text-[#2A1A0A] dark:text-white uppercase transition-colors"
         >
           {data.hero.title[lang]}
         </motion.h1>
