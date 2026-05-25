@@ -38,7 +38,7 @@ export const AppProvider = ({ children }) => {
       root.style.setProperty('--primary', data.brand.colors.primary);
       root.style.setProperty('--secondary', data.brand.colors.bg);
     }
-  }, [theme, data]);
+  }, [theme]);
 
   const addToCart = (product) => {
     toast.dismiss();

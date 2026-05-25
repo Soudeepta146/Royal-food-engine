@@ -29,6 +29,10 @@ body {
   @apply text-zinc-400 !important;
 }
 
+.dark section {
+  background-color: #09090b !important;
+}
+
 /* Reusable Button Classes */
 .btn-gold {
   background-color: var(--primary);

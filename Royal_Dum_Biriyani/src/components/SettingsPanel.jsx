@@ -32,7 +32,7 @@ export const SettingsPanel = () => {
                 onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
                 className="w-full flex items-center justify-between p-3 rounded-2xl bg-royal-bg font-bold text-sm"
               >
-                {theme === 'dark' ? 'Dark Mode' : 'Light Mode'}
+                <span>{theme === 'dark' ? 'Dark Mode' : 'Light Mode'} </span>
                 {theme === 'dark' ? <Moon size={18}/> : <Sun size={18}/>}
               </button>
             </div>
